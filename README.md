@@ -19,6 +19,8 @@ Get to know a little more about me!
 
 - 🌱 I'm currently learning **React, Node.js, Scikit-learn, Pandas, Numpy**
 
+- - 🔭 I’m currently working on an algorithm for an AI bot to solve puzzle games! My family loves playing tabletop games, but it is sometimes difficult to play when we have missing players. While I am still getting started on the project, albeit a personal project, I hope the small things I build can find use to other people's lives as well!
+
 - 📫 How to reach me: **katherine.shih013@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
@@ -26,8 +28,6 @@ Get to know a little more about me!
 </p>
 
 - 😄 Pronouns: She/her
-  
-- ⚡ Fun fact: I used to be scared of monsters hiding in my closest as a child
 
 <h3 align="left">Languages and Tools:</h3>
 - Jupyter Notebooks
@@ -41,3 +41,5 @@ Get to know a little more about me!
 - Javascript
 - HTML
 - CSS
+
+- ⚡ Fun fact: I used to be scared of monsters hiding in my closest as a child 👽
