@@ -1,4 +1,3 @@
-## Hi there 👋
 
 <!--
 **katherineShih113/katherineShih113** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +13,31 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+# Hi 👋, I'm Katherine Shih
+Get to know a little more about me!
+
+- 🌱 I'm currently learning **React, Node.js, Scikit-learn, Pandas, Numpy**
+
+- 📫 How to reach me: **katherine.shih013@gmail.com**
+
+<h3 align="left">Connect with me:</h3>
+- Linked in: www.linkedin.com/in/katherine-shih-tech
+</p>
+
+- 😄 Pronouns: She/her
+  
+- ⚡ Fun fact: I used to be scared of monsters hiding in my closest as a child
+
+<h3 align="left">Languages and Tools:</h3>
+- Jupyter Notebooks
+- Python
+- Java
+- Numpy
+- Pandas
+- Scikit Learn
+- Bootstrap
+- Hugging Face
+- Javascript
+- HTML
+- CSS
